@@ -1,0 +1,340 @@
+/* Swiper Gallery Frontend Styles */
+
+.sss-wrapper {
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+}
+
+/* 3D/special effects need a defined height for proper transformation space */
+.sss-wrapper[data-effect="cube"],
+.sss-wrapper[data-effect="flip"],
+.sss-wrapper[data-effect="fade"] {
+  aspect-ratio: 16 / 9;
+  width: 100%;
+}
+
+.sss-wrapper .swiper {
+  width: 100%;
+  height: auto;
+  position: relative;
+  overflow: hidden;
+}
+
+/* 3D/special effects need a defined height for proper transformation space */
+.sss-wrapper[data-effect="cube"] .swiper,
+.sss-wrapper[data-effect="flip"] .swiper,
+.sss-wrapper[data-effect="fade"] .swiper {
+  height: 100%;
+  min-height: 400px;
+  /* Fallback minimum height for special effects */
+}
+
+.sss-wrapper .swiper[data-scrollbar="true"] {
+  padding-bottom: 20px;
+}
+
+.sss-wrapper .swiper-slide {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  height: auto;
+  flex-shrink: 0;
+  flex-direction: column;
+}
+
+.sss-wrapper .swiper-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.sss-wrapper .swiper-slide .glightbox {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+}
+
+.sss-wrapper .swiper-slide .glightbox img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Scrollbar Styles */
+.sss-wrapper .swiper-scrollbar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  background-color: rgba(0, 0, 0, 0.15);
+  border-radius: 10px;
+  height: 6px;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  pointer-events: auto;
+  width: 100%;
+}
+
+.sss-wrapper .swiper-scrollbar-drag {
+  background-color: rgba(0, 0, 0, 0.6);
+  cursor: grab !important;
+  border-radius: 8px;
+  transition: none;
+  position: relative;
+  height: 100%;
+  user-select: none;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  touch-action: none;
+  pointer-events: auto;
+}
+
+.sss-wrapper .swiper-scrollbar-drag:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.sss-wrapper .swiper-scrollbar-drag:active {
+  cursor: grabbing !important;
+}
+
+/* Pagination Styles */
+.sss-wrapper .swiper-pagination {
+  position: relative;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.sss-wrapper .swiper-pagination-bullet {
+  background-color: #bbb;
+  opacity: 0.7;
+  width: 12px;
+  height: 12px;
+  margin: 0 5px;
+  transition: all 0.3s ease;
+}
+
+.sss-wrapper .swiper-pagination-bullet-active {
+  background-color: #333;
+  opacity: 1;
+  width: 30px;
+  border-radius: 5px;
+}
+
+/* Navigation Buttons */
+.sss-wrapper .swiper-button-prev,
+.sss-wrapper .swiper-button-next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  width: calc(var(--sg-nav-size, 20px) - 8px);
+  height: calc(var(--sg-nav-size, 20px) - 8px);
+  padding: 8px;
+  margin-top: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 50%;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.sss-wrapper .swiper-button-prev:hover,
+.sss-wrapper .swiper-button-next:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.sss-wrapper .swiper-button-prev::after,
+.sss-wrapper .swiper-button-next::after {
+  font-size: 20px;
+  color: white;
+}
+
+.sss-wrapper .swiper-button-prev {
+  left: 15px;
+}
+
+.sss-wrapper .swiper-button-next {
+  right: 15px;
+}
+
+/* Responsive Design */
+/* Only apply fixed heights for standard slide effect, not for special effects (cube, flip, fade) */
+.sss-wrapper[data-effect="slide"] .swiper-slide,
+.sss-wrapper:not([data-effect="cube"]):not([data-effect="flip"]):not([data-effect="fade"]) .swiper-slide {
+  /* Default slide heights will be set by inline styles if needed */
+}
+
+@media (max-width: 768px) {
+
+  /* Only restrict height for non-special effects */
+  .sss-wrapper[data-effect="slide"] .swiper-slide {
+    height: 300px;
+  }
+
+  .sss-wrapper .swiper-button-prev,
+  .sss-wrapper .swiper-button-next {
+    width: var(--sg-nav-size, 40px);
+    height: var(--sg-nav-size, 40px);
+  }
+
+  .sss-wrapper .swiper-button-prev::after,
+  .sss-wrapper .swiper-button-next::after {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  /* Only restrict height for non-special effects */
+  .sss-wrapper[data-effect="slide"] .swiper-slide {
+    height: 200px;
+  }
+
+  .sss-wrapper .swiper-button-prev,
+  .sss-wrapper .swiper-button-next {
+    width: var(--sg-nav-size, 36px);
+    height: var(--sg-nav-size, 36px);
+  }
+
+  .sss-wrapper .swiper-button-prev::after,
+  .sss-wrapper .swiper-button-next::after {
+    font-size: 16px;
+  }
+
+  .sss-wrapper .swiper-pagination-bullet {
+    width: 10px;
+    height: 10px;
+    margin: 0 3px;
+  }
+}
+
+/* Caption Styles */
+.sss-wrapper .swiper-caption-above {
+  font-size: 14px;
+  color: #666;
+  font-style: italic;
+  text-align: center;
+  padding: 10px;
+}
+
+.sss-wrapper .swiper-slide-caption-below {
+  width: 100%;
+  padding: 10px;
+  text-align: center;
+  font-size: 14px;
+  color: #666;
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+
+.sss-wrapper .swiper-slide-inner {
+  position: relative;
+  width: 100%;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sss-wrapper .swiper-slide-inner img,
+.sss-wrapper .swiper-slide-inner .glightbox {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.sss-wrapper .swiper-slide-caption-inside {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 8px;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  font-size: 14px;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  .sss-wrapper .swiper-slide-caption-below {
+    padding: 8px;
+    font-size: 12px;
+  }
+
+  .sss-wrapper .swiper-slide-caption-inside {
+    padding: 8px 8px;
+    font-size: 12px;
+  }
+
+  .sss-wrapper .swiper-captions-above {
+    margin-bottom: 10px;
+    font-size: 12px;
+  }
+
+  .sss-wrapper .swiper-caption-item {
+    font-size: 12px;
+  }
+}
+
+/* GLightbox description "read more" styling */
+.glightbox-container .desc-more {
+  display: none;
+}
+
+/* 3D/Special Effects (Cube, Flip, Fade, Cards) */
+/* These effects need full-size slides to display properly */
+.sss-wrapper[data-effect="cube"] .swiper,
+.sss-wrapper[data-effect="flip"] .swiper,
+.sss-wrapper[data-effect="fade"] .swiper {
+  overflow: visible;
+}
+
+.sss-wrapper[data-effect="cube"] .swiper-slide,
+.sss-wrapper[data-effect="flip"] .swiper-slide,
+.sss-wrapper[data-effect="fade"] .swiper-slide {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+}
+
+.sss-wrapper[data-effect="cube"] .swiper-slide img,
+.sss-wrapper[data-effect="flip"] .swiper-slide img,
+.sss-wrapper[data-effect="fade"] .swiper-slide img,
+.sss-wrapper[data-effect="cube"] .glightbox,
+.sss-wrapper[data-effect="flip"] .glightbox,
+.sss-wrapper[data-effect="fade"] .glightbox {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Show "read more" only on mobile */
+@media (max-width: 768px) {
+  .glightbox-mobile .glightbox-container .desc-more {
+    display: inline;
+    color: #fff;
+    opacity: 0.7;
+    cursor: pointer;
+    text-decoration: underline;
+    font-weight: bold;
+  }
+
+  .glightbox-mobile .glightbox-container .desc-more:hover {
+    opacity: 1;
+  }
+}

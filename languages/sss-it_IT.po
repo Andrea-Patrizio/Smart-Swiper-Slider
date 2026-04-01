@@ -1,0 +1,547 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: swiper slider\n"
+"POT-Creation-Date: 2026-02-06 17:25+0100\n"
+"PO-Revision-Date: 2026-02-06 17:47+0100\n"
+"Last-Translator: \n"
+"Language-Team: swiper slider\n"
+"Language: it_IT\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.8\n"
+"X-Poedit-Basepath: ..\n"
+"X-Poedit-KeywordsList: _e;__;esc_html_e;esc_html__\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: assets/js/admin.js:185
+msgid "Select Images for Slider"
+msgstr "Seleziona le immagini per lo slider"
+
+#: assets/js/admin.js:186 includes/class-admin.php:112
+msgid "Add Images"
+msgstr "Aggiungi immagini"
+
+#: includes/class-admin.php:21 includes/class-admin.php:32
+msgid "Sliders"
+msgstr "Slider"
+
+#: includes/class-admin.php:22
+msgid "Slider"
+msgstr "Slider"
+
+#: includes/class-admin.php:23
+msgid "Search Sliders"
+msgstr "Cerca slider"
+
+#: includes/class-admin.php:24
+msgid "Popular Sliders"
+msgstr "Slider popolari"
+
+#: includes/class-admin.php:25
+msgid "All Sliders"
+msgstr "Tutti gli slider"
+
+#: includes/class-admin.php:26
+msgid "Edit Slider"
+msgstr "Modifica slider"
+
+#: includes/class-admin.php:27
+msgid "Update Slider"
+msgstr "Aggiorna slider"
+
+#: includes/class-admin.php:28 includes/class-admin.php:29
+msgid "Add New Slider"
+msgstr "Aggiungi nuovo slider"
+
+#: includes/class-admin.php:30
+msgid "New Slider Name"
+msgstr "Nome nuovo slider"
+
+#: includes/class-admin.php:31
+msgid "Add or remove Sliders"
+msgstr "Aggiungi o rimuovi slider"
+
+#: includes/class-admin.php:51
+msgid "Slider Images"
+msgstr "Immagine dello slider"
+
+#: includes/class-admin.php:60 includes/class-settings.php:151
+msgid "Slider Settings"
+msgstr "Impostazioni slider"
+
+#: includes/class-admin.php:69 includes/class-settings.php:332
+msgid "Responsive Breakpoints"
+msgstr "Breakpoint reattivi"
+
+#: includes/class-admin.php:78 includes/class-settings.php:335
+msgid "GLightbox Settings"
+msgstr "Impostazioni GLightbox"
+
+#: includes/class-admin.php:145
+msgid "Settings Preset"
+msgstr "Impostazioni predefinite"
+
+#: includes/class-admin.php:149 includes/class-admin.php:472
+#: includes/class-admin.php:606
+msgid "Use Default (Swiper Library)"
+msgstr "Usa predefinite (Libreria Swiper)"
+
+#: includes/class-admin.php:152 includes/class-admin.php:475
+#: includes/class-admin.php:609
+msgid "Use General (Plugin Settings)"
+msgstr "Usa generali (Impostazioni plugin)"
+
+#: includes/class-admin.php:155 includes/class-admin.php:478
+#: includes/class-admin.php:612
+msgid "Use Custom (Custom Below)"
+msgstr "Usa personalizzate (opzioni seguenti)"
+
+#: includes/class-admin.php:159
+msgid ""
+"Choose where to get settings: Swiper default, plugin global settings, or "
+"custom settings below."
+msgstr ""
+"Scegli dove ottenere le impostazioni: impostazioni predefinite di Swiper, "
+"impostazioni globali del plugin o impostazioni personalizzate qui sotto."
+
+#: includes/class-admin.php:164 includes/class-admin.php:628
+#: includes/class-settings.php:466 includes/class-settings.php:704
+msgid "Slides Per View"
+msgstr "Dipositive per vista"
+
+#: includes/class-admin.php:170 includes/class-admin.php:629
+#: includes/class-settings.php:485 includes/class-settings.php:705
+msgid "Space Between (px)"
+msgstr "Spazio (px) fra dipositive"
+
+#: includes/class-admin.php:176 includes/class-settings.php:474
+msgid "Slide Height (px)"
+msgstr "Altezza (px) dipositiva"
+
+#: includes/class-admin.php:180 includes/class-settings.php:479
+msgid ""
+"Leave blank for auto height. Otherwise, enter a value in pixels (e.g., 500)."
+msgstr ""
+"Lasciare vuoto per l'altezza automatica. Altrimenti, immettere un valore in "
+"pixel (ad esempio, 500)."
+
+#: includes/class-admin.php:185 includes/class-settings.php:493
+msgid "Autoplay"
+msgstr "Scorrimento automatico"
+
+#: includes/class-admin.php:191 includes/class-settings.php:502
+msgid "Autoplay Delay (ms)"
+msgstr "Ritardo (ms) scorrimento automatico"
+
+#: includes/class-admin.php:197 includes/class-admin.php:556
+#: includes/class-settings.php:510 includes/class-settings.php:840
+msgid "Loop"
+msgstr "Ciclo"
+
+#: includes/class-admin.php:204 includes/class-settings.php:519
+msgid "Show Pagination"
+msgstr "Mostra paginazione"
+
+#: includes/class-admin.php:209 includes/class-settings.php:525
+msgid "Activates the pagination dots below the slider"
+msgstr "Attiva i punti di impaginazione sotto il cursore"
+
+#: includes/class-admin.php:214 includes/class-settings.php:531
+msgid "Show Navigation"
+msgstr "Mostra navigazione"
+
+#: includes/class-admin.php:219
+msgid "Activates the navigation arrows on the slider"
+msgstr "Attiva le frecce di navigazione ai lati dello slider"
+
+#: includes/class-admin.php:224 includes/class-settings.php:543
+msgid "Navigation diameter (px)"
+msgstr "Diametro della navigazione (px)"
+
+#: includes/class-admin.php:228 includes/class-settings.php:548
+msgid ""
+"Diameter of the navigation arrows. Leave blank to use the default sizes "
+"(20px). <strong>Note:</strong> take in consideration the padding around the "
+"arrows (8px)."
+msgstr ""
+"Diametro delle frecce di navigazione. Lasciare vuoto per utilizzare le "
+"dimensioni predefinite (20px). <strong>Nota</strong> considera la spaziatura "
+"interna attorno alle frecce (8px)."
+
+#: includes/class-admin.php:233 includes/class-settings.php:554
+msgid "Auto Height"
+msgstr "Altezza automatica"
+
+#: includes/class-admin.php:237 includes/class-settings.php:560
+msgid ""
+"Adapts the slider wrapper height to the height of the currently active slide"
+msgstr ""
+"Adatta l'altezza del wrapper dello slider all'altezza della diapositiva "
+"attualmente attiva"
+
+#: includes/class-admin.php:242 includes/class-settings.php:566
+msgid "Centered Slides"
+msgstr "Centra diapositive"
+
+#: includes/class-admin.php:248 includes/class-settings.php:576
+msgid "Effect"
+msgstr "Effetto"
+
+#: includes/class-admin.php:252 includes/class-admin.php:510
+#: includes/class-settings.php:581 includes/class-settings.php:789
+msgid "Slide"
+msgstr "Scorrimento"
+
+#: includes/class-admin.php:255 includes/class-admin.php:494
+#: includes/class-admin.php:513 includes/class-settings.php:584
+#: includes/class-settings.php:771 includes/class-settings.php:792
+msgid "Fade"
+msgstr "Dissolvenza"
+
+#: includes/class-admin.php:258 includes/class-settings.php:587
+msgid "Cube"
+msgstr "Cubo"
+
+#: includes/class-admin.php:261 includes/class-settings.php:590
+msgid "CoverFlow"
+msgstr "Scorrimento 3D"
+
+#: includes/class-admin.php:264 includes/class-settings.php:593
+msgid "Flip"
+msgstr "Ribaltamento"
+
+#: includes/class-admin.php:268 includes/class-settings.php:597
+msgid ""
+"<strong>Note:</strong> Cube, Flip, and Fade effects will display as a single "
+"slide and ignore breakpoint settings for responsive behavior."
+msgstr ""
+"<strong>Nota:</strong> gli effetti Cubo, Ribaltamento e Dissolvenza verranno "
+"visualizzati come una singola diapositiva e ignoreranno le impostazioni dei "
+"breakpoint reattivi."
+
+#: includes/class-admin.php:273 includes/class-settings.php:603
+msgid "Keyboard Navigation"
+msgstr "Navigazione da tastiera"
+
+#: includes/class-admin.php:278 includes/class-settings.php:609
+msgid "Enables navigation through slides using keyboard"
+msgstr "Consente la navigazione tra le diapositive tramite tastiera"
+
+#: includes/class-admin.php:283 includes/class-settings.php:615
+msgid "Mousewheel Control"
+msgstr "Controllo con rotella del mouse"
+
+#: includes/class-admin.php:289 includes/class-settings.php:628
+msgid "Show Scrollbar"
+msgstr "Mostra la barra di scorrimento"
+
+#: includes/class-admin.php:293 includes/class-settings.php:634
+msgid ""
+"<strong>Note:</strong> not working properly with \"loop\" option activated"
+msgstr ""
+"<strong>Nota:</strong> non funziona correttamente con l'opzione \"ciclo\" "
+"attivata"
+
+#: includes/class-admin.php:298 includes/class-settings.php:640
+msgid "Use Caption"
+msgstr "Usa didascalia"
+
+#: includes/class-admin.php:303 includes/class-settings.php:646
+msgid "Display image captions from WordPress media library."
+msgstr ""
+"Visualizza le didascalie delle immagini dalla libreria multimediale di "
+"WordPress."
+
+#: includes/class-admin.php:308 includes/class-settings.php:652
+msgid "Caption Position"
+msgstr "Posizione della didascalia"
+
+#: includes/class-admin.php:313 includes/class-settings.php:658
+msgid "Above Slide"
+msgstr "Sopra diapositiva"
+
+#: includes/class-admin.php:316 includes/class-settings.php:661
+msgid "Below Slide"
+msgstr "Sotto diapositiva"
+
+#: includes/class-admin.php:319 includes/class-settings.php:664
+msgid "Inside Slide"
+msgstr "Dentro diapostiva"
+
+#: includes/class-admin.php:397
+msgid "Images"
+msgstr "Immagini"
+
+#: includes/class-admin.php:398
+msgid "Shortcode"
+msgstr "Shortcode"
+
+#: includes/class-admin.php:459
+msgid "Lightbox"
+msgstr "Lightbox"
+
+#: includes/class-admin.php:463
+msgid "Enable GLightbox to open slides in a lightbox."
+msgstr "Abilita GLightbox per aprire le diapositive in una lightbox."
+
+#: includes/class-admin.php:468
+msgid "GLightbox Mode"
+msgstr "Modalità GLightbox"
+
+#: includes/class-admin.php:482
+msgid ""
+"Choose where to get GLightbox settings: library default, plugin global "
+"settings, or custom settings below."
+msgstr ""
+"Scegli dove ottenere le impostazioni di GLightbox: impostazioni predefinite "
+"della libreria, impostazioni globali del plugin o impostazioni "
+"personalizzate qui sotto."
+
+#: includes/class-admin.php:487 includes/class-settings.php:763
+msgid "Open/Close Effect"
+msgstr "Effetto di apertura/chiusura"
+
+#: includes/class-admin.php:491 includes/class-admin.php:516
+#: includes/class-settings.php:768 includes/class-settings.php:795
+msgid "Zoom"
+msgstr "Zoom"
+
+#: includes/class-admin.php:497 includes/class-settings.php:774
+msgid "None"
+msgstr "Nessuno"
+
+#: includes/class-admin.php:501 includes/class-settings.php:778
+msgid "Effect for opening and closing the lightbox."
+msgstr "Effetto per l'apertura e la chiusura del lightbox."
+
+#: includes/class-admin.php:506 includes/class-settings.php:784
+msgid "Slide Effect"
+msgstr "Effetto scorrimento"
+
+#: includes/class-admin.php:520 includes/class-settings.php:799
+msgid "Effect when navigating between slides in the lightbox."
+msgstr "Effetto durante la navigazione tra le diapositive."
+
+#: includes/class-admin.php:525 includes/class-settings.php:805
+msgid "Description Length"
+msgstr "Lunghezza descrizione"
+
+#: includes/class-admin.php:529 includes/class-settings.php:810
+msgid ""
+"Number of characters before truncating the description with \"...read more\""
+msgstr ""
+"Numero di caratteri prima di troncare la descrizione con \"...leggi di più\""
+
+#: includes/class-admin.php:534 includes/class-settings.php:816
+msgid "Description Position"
+msgstr "Posizione desrizione"
+
+#: includes/class-admin.php:538 includes/class-settings.php:821
+msgid "Top"
+msgstr "Sopra"
+
+#: includes/class-admin.php:541 includes/class-settings.php:824
+msgid "Bottom"
+msgstr "Sotto"
+
+#: includes/class-admin.php:544 includes/class-settings.php:827
+msgid "Left"
+msgstr "Sinistra"
+
+#: includes/class-admin.php:547 includes/class-settings.php:830
+msgid "Right"
+msgstr "Destra"
+
+#: includes/class-admin.php:551 includes/class-settings.php:834
+msgid "Position of the image description in the lightbox."
+msgstr "Posizione della descrizione dell'immagine nel lightbox."
+
+#: includes/class-admin.php:560 includes/class-settings.php:845
+msgid "Enable looping in the lightbox gallery."
+msgstr "Abilita il loop durante la navigazione delle immagini nella lightbox."
+
+#: includes/class-admin.php:602
+msgid "Breakpoints Preset"
+msgstr "Breakpoint predefiniti"
+
+#: includes/class-admin.php:616
+msgid ""
+"Choose where to get breakpoints: Swiper default, plugin global settings, or "
+"custom breakpoints below."
+msgstr ""
+"Scegli dove ottenere i breakpoint: predefiniti di Swiper, impostazioni "
+"globali del plugin o breakpoint personalizzati qui sotto."
+
+#: includes/class-admin.php:623
+msgid ""
+"Configure breakpoints for responsive views. Larger breakpoint values take "
+"precedence."
+msgstr ""
+"Configura i breakpoint reattivi predefiniti. I valori di breakpoint più "
+"grandi hanno la precedenza."
+
+#: includes/class-admin.php:627 includes/class-settings.php:703
+msgid "Breakpoint (px)"
+msgstr "Breakpoint (px)"
+
+#: includes/class-admin.php:630 includes/class-settings.php:706
+msgid "Action"
+msgstr "Azione"
+
+#: includes/class-admin.php:653 includes/class-settings.php:729
+msgid "Add Breakpoint"
+msgstr "Aggiungi breakpoint"
+
+#: includes/class-frontend.php:148
+msgid "Slider ID is missing"
+msgstr "L'ID dello slider è mancante"
+
+#: includes/class-frontend.php:153
+msgid "Slider not found"
+msgstr "Slider non trovata"
+
+#: includes/class-frontend.php:162
+msgid "No images in this slider"
+msgstr "Non ci sono immagini in questo slider"
+
+#: includes/class-settings.php:35
+msgid "Slider settings saved to custom database!"
+msgstr "Impostazioni di slider salvate nel database personalizzato!"
+
+#: includes/class-settings.php:152
+msgid "Settings"
+msgstr "Impostazioni"
+
+#: includes/class-settings.php:329
+msgid "General Options"
+msgstr "Opzioni generali"
+
+#: includes/class-settings.php:338
+msgid "Style"
+msgstr "Stile"
+
+#: includes/class-settings.php:341
+msgid "Paths"
+msgstr "Percorsi"
+
+#: includes/class-settings.php:389
+msgid "Swiper CSS URL"
+msgstr "URL del Swiper CSS"
+
+#: includes/class-settings.php:394
+msgid "Leave blank to use local file from assets/css/swiper-bundle.min.css"
+msgstr ""
+"Lasciare vuoto per utilizzare il file locale da assets/css/swiper-"
+"bundle.min.css"
+
+#: includes/class-settings.php:400
+msgid "Swiper JS URL"
+msgstr "URL del Swiper JS"
+
+#: includes/class-settings.php:405
+msgid ""
+"Leave blank to use local file from assets/js/vendor/swiper-bundle.min.js"
+msgstr ""
+"Lasciare vuoto per utilizzare il file locale da assets/css/vendor/swiper-"
+"bundle.min.js"
+
+#: includes/class-settings.php:411
+msgid "GLightbox CSS URL"
+msgstr "URL del GLightbox CSS"
+
+#: includes/class-settings.php:416
+msgid "Leave blank to use local file from assets/css/vendor/glightbox.min.css"
+msgstr ""
+"Lasciare vuoto per utilizzare il file locale da assets/css/vendor/"
+"glightbox.min.css"
+
+#: includes/class-settings.php:422
+msgid "GLightbox JS URL"
+msgstr "URL del GLightbox JS"
+
+#: includes/class-settings.php:427
+msgid "Leave blank to use local file from assets/js/glightbox.min.js"
+msgstr ""
+"Lasciare vuoto per utilizzare il file locale da assets/js/vendor/"
+"glightbox.min.js"
+
+#: includes/class-settings.php:433
+msgid "Delete Tables on Uninstall"
+msgstr "Cancella le tabelle alla rimozione"
+
+#: includes/class-settings.php:438
+msgid ""
+"If checked, all plugin tables will be deleted when you uninstall the plugin."
+msgstr ""
+"Se selezionata, tutte le tabelle dei plugin verranno eliminate quando si "
+"disinstalla il plugin."
+
+#: includes/class-settings.php:537
+msgid "Activates the navigation arrows on the sides of the slider"
+msgstr "Attiva le frecce di navigazione ai lati del cursore"
+
+#: includes/class-settings.php:621
+msgid "Enables navigation through slides using mouse wheel"
+msgstr ""
+"Consente la navigazione tra le diapositive utilizzando la rotellina del mouse"
+
+#: includes/class-settings.php:697
+msgid ""
+"Configure default responsive breakpoints. Larger breakpoint values take "
+"precedence."
+msgstr ""
+"Configura i breakpoint reattivi predefiniti. I valori di breakpoint più "
+"grandi hanno la precedenza."
+
+#: includes/class-settings.php:864
+msgid "Main Color"
+msgstr "Colore principale"
+
+#: includes/class-settings.php:869
+msgid ""
+"Color used for scrollbar dragger, pagination dots, and navigation arrows."
+msgstr ""
+"Colore utilizzato per il trascinamento della barra di scorrimento, i punti "
+"di impaginazione e le frecce di navigazione."
+
+#: includes/class-settings.php:875
+msgid "Slides Border Radius (px)"
+msgstr "Raggio del bordo delle diapositive (px)"
+
+#: includes/class-settings.php:880
+msgid "Border radius applied to slide images."
+msgstr "Raggio del bordo applicato alle immagini delle diapositive."
+
+#: includes/class-settings.php:886
+msgid "Pagination Dot Diameter (px)"
+msgstr "Diametro del punto di paginazione (px)"
+
+#: includes/class-settings.php:891
+msgid "Diameter of pagination bullet dots."
+msgstr "Diametro dei punti elenco di paginazione."
+
+#: includes/class-settings.php:897
+msgid "Scrollbar Height (px)"
+msgstr "Altezza barra di scorrimento (px)"
+
+#: includes/class-settings.php:902
+msgid "Height of the scrollbar track and dragger."
+msgstr "Altezza della barra di scorrimento e del trascinamento."
+
+#: includes/class-settings.php:908
+msgid "Use CSS Below"
+msgstr "Usa il CSS sotto"
+
+#: includes/class-settings.php:916
+msgid "Custom CSS"
+msgstr "CSS personalizzato"
+
+#: includes/class-settings.php:921
+msgid ""
+"Add custom CSS code for your galleries. This will be applied to all "
+"galleries if enabled."
+msgstr ""
+"Aggiungi codice CSS personalizzato per le tue gallerie. Se abilitato, verrà "
+"applicato a tutte le gallerie."
